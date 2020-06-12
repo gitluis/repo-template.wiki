@@ -1,4 +1,4 @@
-# [SW Best Practices](Software-Best-Practices)
+# [Software](Software-Best-Practices)
 
 * [Development](Software-Best-Practices#development)
 * [Documentation](Software-Best-Practices#documentation)

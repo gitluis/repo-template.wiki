@@ -1,4 +1,4 @@
-## [Software Best Practices](#software-best-practices)
+## [Software Best Practices](Software-Best-Practices)
 
 * [Development](#development)
 * [Documentation](#documentation)

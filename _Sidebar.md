@@ -1,11 +1,11 @@
 ## [Software Best Practices](Software-Best-Practices)
 
-* [Development](#development)
-* [Documentation](#documentation)
+* [Development](Software-Best-Practices#development)
+* [Documentation](Software-Best-Practices#documentation)
 
 
-## [Contribution](#contribution)
+## [Contribution](Contribution)
 
-* [Branch Naming Convention](#branch-naming-convention)
-* [How-to Contribute](#how-to-contribute)
-* [Pull Requests](#pull-requests)
+* [Branch Naming Convention](Contribution#branch-naming-convention)
+* [How-to Contribute](Contribution#how-to-contribute)
+* [Pull Requests](Contribution#pull-requests)

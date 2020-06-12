@@ -1,4 +1,4 @@
-For those team members willing to contribute to the toolbox make sure you understand the content hereby explained before doing anything.
+For those team members willing to contribute, make sure you understand the content hereby explained before doing anything.
 
 * [Contribution](#contribution)
     * [Branch Naming Convention](#branch-naming-convention)
@@ -29,7 +29,7 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
     * Back to step 2 upon failures
 5. Push local branch to remote repository
     * `git push origin dev-*`
-6. Create a pull-request against `qa` branch
+6. Create a pull-request against `software-qa` branch
 7. Request feedback from peers or reviewers
 
 ## Pull Requests
@@ -40,8 +40,8 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
    * Back to step 1 upon failures
 3. Push new changes implemented
 4. Repeat steps 1-3 until team agreement
-5. Run unit test suite from `qa` branch
+5. Run unit test suite from `software-qa` branch
    * All tests must pass
 6. If test suite passes, approve review changes
    * Back to step 1 upon failures
-7. Merge changes in `qa` to `master` branch
+7. Merge changes in `software-qa` to `master` branch

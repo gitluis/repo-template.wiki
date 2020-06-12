@@ -1,5 +1,3 @@
-# Software Best Practices
-
 The following is a collection of software best practices we follow or have adopted and used in our toolbox software code along with some exceptions.
 
 * [Software Best Practices](#software-best-practices)

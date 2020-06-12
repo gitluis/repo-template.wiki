@@ -12,5 +12,5 @@ The purpose of this wiki is to document template releases and changes to the doc
   * [Enhancements](v1.0.1#Enhancements)
   * [Contributors](v1.0.0#Contributors)
 * [What's new in 1.0.0 (Jun 12, 2020)](v1.0.0)
-  * [General](v1.0.0#General)
+  * [Additions](v1.0.0#Additions)
   * [Contributors](v1.0.0#Contributors)

@@ -1,4 +1,4 @@
-The following is a collection of software best practices we follow or have adopted and used in our software code along with some exceptions.
+The following is a collection of software best practices adopted for reliable, consistent, robust and maintainable code.
 
 * [Software Best Practices](#software-best-practices)
    * [Development](#development)

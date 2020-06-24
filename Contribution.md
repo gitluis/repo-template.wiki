@@ -29,7 +29,7 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
     * Back to step 2 upon failures
 5. Push local branch to remote repository
     * `git push origin dev-*`
-6. Create a pull-request
+6. Create a pull request
     * base: `master` branch
     * compare: `dev-*` branch
 7. Assign pull request reviewers to receive feedback

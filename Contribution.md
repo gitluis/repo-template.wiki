@@ -8,7 +8,7 @@ For those team members willing to contribute, make sure you understand the conte
 
 ## Branch Naming Convention
 
-All development branches are to be named after `dev-*` where `*` shall be replaced by the branch name. The branch name shall reflect what the branch was created for or intended to be worked on (defect/bug fix, addition, enhancement, etc.).
+All development branches are to be named `dev-*` where `*` shall be replaced by the branch name. The branch name shall reflect what the branch was created for or intended to be worked on (defect/bug fix, addition, enhancement, etc.).
 
 Examples:
 | Branch Purpose                        | Bad Name         | Good Name                |
@@ -29,8 +29,12 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
     * Back to step 2 upon failures
 5. Push local branch to remote repository
     * `git push origin dev-*`
-6. Create a pull-request against `software-qa` branch
-7. Request feedback from peers or reviewers
+6. Create a pull-request
+    * base: `master` branch
+    * compare: `dev-*` branch
+7. Assign pull request reviewers to receive feedback
+
+> Note: `*` shall be replaced by the branch name.
 
 ## Pull Requests
 
@@ -40,8 +44,10 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
    * Back to step 1 upon failures
 3. Push new changes implemented
 4. Repeat steps 1-3 until team agreement
-5. Run unit test suite from `software-qa` branch
+5. Run unit test suite from `dev-*` branch
    * All tests must pass
-6. If test suite passes, approve review changes
+6. If test suite passes, approve review
    * Back to step 1 upon failures
-7. Merge changes in `software-qa` to `master` branch
+7. Merge changes in `dev-*` to `master` branch
+
+> Note: `*` shall be replaced by the branch name.

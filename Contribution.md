@@ -32,7 +32,7 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
 6. Create a new pull request
     * base: `master` branch
     * compare: `dev-*` branch
-7. Assign pull request reviewers to receive feedback
+7. Assign reviewers to the pull request to receive feedback
 
 > Note: `*` shall be replaced by the branch name.
 

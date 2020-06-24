@@ -34,7 +34,7 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
     * compare: `dev-*` branch
 7. Assign reviewers to the pull request to receive feedback
 
-> Note: `*` shall be replaced by the branch name.
+Note: `*` shall be replaced by the branch name.
 
 ## Pull Requests
 
@@ -50,4 +50,4 @@ Remember, **explicit is better than implicit** (add, fix, refactor, bug/defect, 
    * Back to step 1 upon failures
 7. Merge changes in `dev-*` to `master` branch
 
-> Note: `*` shall be replaced by the branch name.
+Note: `*` shall be replaced by the branch name.

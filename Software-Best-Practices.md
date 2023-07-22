@@ -9,7 +9,7 @@ The following is a collection of software best practices adopted for reliable, c
 
 In regards to software development, we use the following guidelines:
 * [The Zen of Python](https://www.python.org/dev/peps/pep-0020/#id2)
-* [Pandas code style guide](https://pandas.pydata.org/pandas-docs/stable/development/code_style.html)
+* [Pandas code style guide](https://pandas.pydata.org/pandas-docs/version/1.2.4/development/contributing_docstring.html)
 * [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
 
 
